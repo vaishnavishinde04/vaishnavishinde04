@@ -80,13 +80,6 @@ Feel free to explore my repositories and connect with me! 😊
 - Developed attendance tracking and leave management modules.
 - Built REST APIs for attendance reports and automated payslip generation.
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaishnavishinde04&theme=transparent" alt="GitHub Streak"/>
-</p>
 
 ---
 
