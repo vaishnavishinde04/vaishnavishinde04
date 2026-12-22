@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi, I'm Vaishnavi Shinde 👋</h1>
 
-<h3 align="center">A passionate Java Backend Developer from India</h3>
+<h3 align="center">A passionate Java Backend Developer</h3>
 
 ---
 
