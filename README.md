@@ -5,7 +5,7 @@
 
 ## About Me
 
-I'm a Java Backend Developer with 2.5 years of experience, including a 4-month internship, in developing and maintaining backend applications using Java, Spring Boot, REST APIs and microservices.
+I'm a Java Backend Developer with 2.5 years of experience, in developing and maintaining backend applications using Java, Spring Boot, REST APIs and microservices.
 
 I'm passionate about writing clean, maintainable code, improving application performance and troubleshooting production issues.
 
