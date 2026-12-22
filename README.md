@@ -39,9 +39,3 @@ I'm passionate about writing clean, maintainable code, improving application per
 - Developed attendance tracking and leave management modules.
 - Built REST APIs for attendance reports and automated payslip generation.
 
-## Currently Learning
-
-- Microservices design patterns
-- System design and distributed systems
-- Kubernetes
-- Data structures and algorithms
